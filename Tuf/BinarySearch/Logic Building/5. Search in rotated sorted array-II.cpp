@@ -72,11 +72,15 @@ public:
 
             if (nums[mid] == target) return true;
 
+
+
             if(arr[low] == arr[mid] && arr[mid]==arr[high]){
                 low ++;
                 high --;
                 continue;
             }
+
+            
 
             if (nums[low] <= nums[mid]) {
                 if (nums[low] <= target && target <= nums[mid]) {

@@ -68,6 +68,10 @@ Better:
 
 Approach: Using Bounds
 
+Take Away:
+- no mid == x search required
+- lower bound and upper bound 
+
 int lowerBound(vector<int> &nums, int target) {
         int low = 0, high = nums.size() - 1;
         int ans = nums.size(); 
@@ -127,68 +131,66 @@ Optimal:
 
 Approach: Binary Search
 
+class Solution
+{
+private:
 
-class Solution {
-   private:
-    int first(vector<int> &nums, int target) {
-        int ans = -1;
+    int firstOccurrence(vector<int> &nums, int target) {
+        int low = 0, high = nums.size() - 1;
+        int first = -1;
 
-        int n = nums.size();
+        while(low <= high) {
+            int mid = low + high / 2; 
 
-        int low = 0;
-        int high = n-1;
+            if(nums[mid] == target) {
+                first = mid;
+                high = mid - 1;  
+            } 
 
-        while (low <= high) {
-            int mid = (low + high) / 2;
-
-            if (nums[mid] == target) {
-                ans = mid;
-                high = mid - 1;
-            } else if (nums[mid] < target) {
-                low = mid + 1;
-            } else {
-                high = mid - 1;
+            else if(nums[mid] < target) {
+                low = mid + 1;  
+            } 
+            
+            else {
+                high = mid - 1;  
             }
         }
-
-        return ans;
+        return first;
     }
 
-    int last(vector<int> &nums, int target) {
-        int ans = -1;
+    int lastOccurrence(vector<int> &nums, int target) {
+        int low = 0, high = nums.size() - 1;
+        int last = -1;
 
-        int n = nums.size();
+        while(low <= high) {
+            int mid = low + high / 2;
 
-        int low = 0;
-        int high = n-1;
-
-        while (low <= high) {
-            int mid = (low + high) / 2;
-
-            if (nums[mid] == target) {
-                ans = mid;
+            if(nums[mid] == target) {
+                last = mid;
                 low = mid + 1;
-            } else if (nums[mid] < target) {
-                low = mid + 1;
-            } else {
-                high = mid - 1;
+            } 
+            
+            else if(nums[mid] < target) {
+                low = mid + 1;  
+            } 
+            
+            else {
+                high = mid - 1; 
             }
         }
-
-        return ans;
+        return last;
     }
 
-   public:
+public:
     vector<int> searchRange(vector<int> &nums, int target) {
-        vector<int> ans;
 
-        int fir = first(nums, target);
-        int las = last(nums, target);
+        int first = firstOccurrence(nums, target); 
+        
+        if(first == -1) return {-1, -1};  
 
-        ans.push_back(fir);
-        ans.push_back(las);
+        int last = lastOccurrence(nums, target);  
 
-        return ans;
+        return {first, last};  
     }
 };
 

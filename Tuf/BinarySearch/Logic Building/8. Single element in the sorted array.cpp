@@ -123,8 +123,7 @@ public:
             if (                      
                 (mid % 2 == 1 && nums[mid] == nums[mid - 1])      
                 || 
-                (mid % 2 == 0 && nums[mid] == nums[mid + 1])) {   
----> (even, odd) if mid is in odd mid-1 checking even ind, if mid is in even checking odd ind index. 
+                (mid % 2 == 0 && nums[mid] == nums[mid + 1])) {   ---> (even, odd) if mid is in odd mid-1 checking even ind, if mid is in even checking odd ind index. 
 
                 low = mid + 1;
             }

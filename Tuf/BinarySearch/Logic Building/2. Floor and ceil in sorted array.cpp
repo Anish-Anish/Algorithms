@@ -27,13 +27,17 @@ Constraints
 
 ----------------------------------------------------------------
 
-Brute:
+Solution:
 
 Approach: binary search (iterative)
 
+Takeaway:
+- slight modification in lower and upper bound 
+- no mid == x search is required 
+- only upper and lower bound search is required for this kind of problem
+- ceil is lower bound 
 
-Floor : lower bound of x (smallest num >= x)
-Ceil : upper bound of x (largest num <= x)
+
 
 arr = [10, 20, 30, 40, 50]
 x = 25 (x not in array)

@@ -50,7 +50,7 @@ Optimal:
 
 Approach: Binary Search 
 
-key take up : 
+key Takeaway: 
  - identify the sorted half technique 
  - and then eliminate it. 
  - it may be right half or left half 

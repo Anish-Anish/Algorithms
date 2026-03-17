@@ -35,7 +35,36 @@ Constraints
 
 Brute:
 
+
+Approach: Iterative Approach
+
+class Solution {
+public:
+    int lowerBound(vector<int>& nums, int x) {
+        int n = nums.size();
+        for (int i = 0; i < n; i++) {
+            if (nums[i] >= x) {
+
+                return i;
+            }
+        }
+
+        return n;
+    }
+};
+
+
+------------------------------------------------------------------
+
+Optimal:
+
 Approach: binary search (iterative)
+
+key Takeaway:
+-  only difference between lower bound and upper bound is 
+    - lower bound: nums[mid] >= x
+    - upper bound: nums[mid] > x
+
 
 class Solution {
    private:
