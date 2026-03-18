@@ -76,3 +76,88 @@ class Solution {
 TC: O(logN)
 SC: O(1)
 
+
+====================================================================================
+            MOUNTAIN PEAK FINDING LARGEST IN ROTATED SORTED ARRAY
+====================================================================================
+
+In a mountain array with peak index i, any element at index 
+with index less than i would obey arr[index] < arr[index + 1]. 
+Furthermore, any index greater than or equal to i would follow the 
+rule arr[index] > arr[index + 1] (and not obey arr[index] < arr[index + 1]).
+
+A scenario like this where our task is to search 
+for an element i from a given range (l, r) 
+where all values smaller than i satisfy a certain condition 
+and all values greater than or equal to i do not satisfy it (or vice-versa) 
+can be solved optimally with a binary search algorithm.
+
+
+Normal Binary Search
+You compare with a target:
+
+nums[mid] == target
+nums[mid] < target
+nums[mid] > target
+
+✅ Here (Mountain / Peak problems)
+
+👉 There is NO target
+
+So instead, you ask:
+
+“Which side of the array has the answer?”
+
+[1, 3, 5, 7, 6, 4, 2]
+        ↑ peak
+
+        Split mentally:
+
+Left side → strictly increasing 📈
+
+Right side → strictly decreasing 📉
+
+
+🤯 Why this works?
+Case 1:
+nums[mid] < nums[mid + 1]
+
+👉 You are on the increasing slope
+
+1   3   5   7
+        ↑ mid
+            ↑ mid+1
+
+➡️ Peak is on the right side
+
+
+Case 2:
+nums[mid] > nums[mid + 1]
+
+👉 You are on the decreasing slope OR at peak
+
+7   6   4
+↑ mid
+    ↑ mid+1
+
+➡️ Peak is on the left side (including mid)
+
+
+🔥 So the binary search becomes:
+if(nums[mid] < nums[mid + 1])
+    low = mid + 1;
+else
+    high = mid;
+
+
+====================================================================================
+🧠 How to think of this pattern
+
+Instead of thinking:
+
+❌ “Find target”
+
+Think:
+
+✅ “Find the boundary where increasing → decreasing”
+====================================================================================
