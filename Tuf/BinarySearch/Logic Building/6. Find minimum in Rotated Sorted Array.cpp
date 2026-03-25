@@ -47,7 +47,7 @@ Approach: Binary Search
 key Takeaway:
 
 - eliminate the left or right half
-- the start of the sorted part will always have the minimum element 
+- start of the sorted part will always have the minimum element 
 - no need to compare the exact match of the element. 
 
 class Solution {
@@ -109,7 +109,7 @@ So instead, you ask:
 “Which side of the array has the answer?”
 
 [1, 3, 5, 7, 6, 4, 2]
-        ↑ peak
+       ↑ peak
 
         Split mentally:
 
@@ -117,8 +117,8 @@ Left side → strictly increasing 📈
 
 Right side → strictly decreasing 📉
 
-
 🤯 Why this works?
+
 Case 1:
 nums[mid] < nums[mid + 1]
 

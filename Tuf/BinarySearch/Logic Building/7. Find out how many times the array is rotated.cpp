@@ -82,9 +82,6 @@ public:
         int index = -1;
         while (low <= high) {
             int mid = (low + high) / 2;
-            
-            /* Search space is already sorted then nums[low] will always be 
-            the minimum in that search space */
 
             if (nums[low] <= nums[high]) {
                 if (nums[low] < ans) {
@@ -93,22 +90,22 @@ public:
                 }
                 break;
             }
-            // If left part is sorted update the ans
+            
             if (nums[low] <= nums[mid]) {
                 if (nums[low] < ans) {
                     index = low;
                     ans = nums[low];
                 }
-                // Eliminate left half
+               
                 low = mid + 1;
             }
             else { 
-                /*update the ans if it is less than nums[mid] */
+                
                 if (nums[mid] < ans) {
                     index = mid;
                     ans = nums[mid];
                 }
-                // Eliminate right half
+                
                 high = mid - 1;
             }
         }

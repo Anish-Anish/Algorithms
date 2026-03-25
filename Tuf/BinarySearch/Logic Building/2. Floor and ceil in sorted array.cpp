@@ -29,7 +29,7 @@ Constraints
 
 Solution:
 
-Approach: binary search (iterative)
+Approach: binary search 
 
 Takeaway:
 - slight modification in lower and upper bound 
