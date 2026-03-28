@@ -141,7 +141,7 @@ public:
     double median(vector<int>& arr1, vector<int>& arr2) {
         int n1 = arr1.size(), n2 = arr2.size();
 
-        if (n1 > n2) return median(arr2, arr1);
+        if (n1 > n2) return median(arr2, arr1);         // Important
 
         int n = n1 + n2;
         

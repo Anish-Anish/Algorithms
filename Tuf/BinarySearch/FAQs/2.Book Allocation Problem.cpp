@@ -4,15 +4,17 @@ Book Allocation Problem
 
 similar to : --- Painters Partition Problem ---
 
-Given an array nums of n integers, where nums[i] represents the number
-of pages in the i-th book, and an integer m representing the number of students,
+Given an array nums of n integers, where 
+nums[i] represents the number of pages in the i-th book, 
+and m representing the number of students,
 allocate all the books to the students so that each student gets at least one book,
 each book is allocated to only one student, and the allocation is contiguous.
 
+Allocate the books to m students in such a way that the 
 
+-> maximum number of pages assigned to a student is minimized.
 
-Allocate the books to m students in such a way that the maximum number of pages
-assigned to a student is minimized. If the allocation of books is not possible, return -1.
+If the allocation of books is not possible, return -1.
 
 
 Example 1
@@ -36,6 +38,13 @@ Constraints
   1 <= nums[i] <= 10^5
 
 
+------------------------------------------------------------------------------------------
+        Note: 
+            In this kinds of probles we need to find the low and high, 
+            that is the most req skill i guess._Nonnull
+            caz from koko eating, bouquet, agressive cows, book allocation etc...
+            
+            uses this only.
 ------------------------------------------------------------------------------------------
 
 Brute:

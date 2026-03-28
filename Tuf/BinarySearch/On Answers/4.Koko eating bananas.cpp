@@ -17,7 +17,7 @@ Example 1
 
     Output: 5
 
-    Explanation: If Koko eats 5 bananas/hr, he will take 2, 3, 2, and 1 hour to eat the piles accordingly. 
+    Explanation: If Koko eats 5 bananas/hr, he will take 2, 3, 2, 1 hour to eat the piles accordingly. 
     So, he will take 8 hours to complete all the piles.  
 
 Example 2
@@ -59,12 +59,12 @@ private:
         return maxi;
     }
 
-    long long calculateTotalHours(vector<int> &v, int hourly) {
+    long long calculateTotalHours(vector<int> &v, int no_of_bns) {
         long long totalH = 0;
         int n = v.size();
         
         for (int i = 0; i < n; i++) {
-            totalH += ceil((double)(v[i]) / (double)(hourly));
+            totalH += ceil((double)(v[i]) / (double)(no_of_bns));
         }
         return totalH;
     }
@@ -111,12 +111,12 @@ private:
     }
 
 
-    long long calculateTotalHours(vector<int>& nums, int hourly) {
+    long long calculateTotalHours(vector<int>& nums, int no_of_bns) {
         long long totalH = 0;
         int n = nums.size();
         
         for (int i = 0; i < n; i++) {
-            totalH += ceil((double) nums[i] / (double) hourly);
+            totalH += ceil((double) nums[i] / (double) no_of_bns);
         }
         return totalH;
     }

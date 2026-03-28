@@ -10,6 +10,8 @@ each containing k roses. Return -1 if it is not possible.
 Example 1
 
     Input: n = 8, nums = [7, 7, 7, 7, 13, 11, 12, 7], m = 2, k = 3
+                          |      |        |        |
+                          --------        ---------
     Output: 12
 
     Explanation: On the 12th the first 4 flowers and the last 3 flowers 

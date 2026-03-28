@@ -76,8 +76,8 @@ mid^2 = 100 > 20 ❌
 Too big → move LEFT
 
 high = 9
-
-teration 2
+------------------------
+Iteration 2
 low = 1, high = 9
 mid = 5
 
@@ -90,7 +90,7 @@ Too big → move LEFT
 
 high = 4
 
-
+------------------------
 🔄 Iteration 3
 low = 1, high = 4
 mid = 2
@@ -101,7 +101,7 @@ mid = 2
 
 mid^2 = 4 <= 20 ✅
 
-
+------------------------
 Iteration 4
 low = 3, high = 4
 mid = 3
@@ -115,6 +115,8 @@ mid^2 = 9 <= 20 ✅
 👉 Valid → go RIGHT
 
 low = 4
+
+------------------------
 🔄 Iteration 5
 low = 4, high = 4
 mid = 4
@@ -135,7 +137,7 @@ low = 5, high = 4  → STOP
 
 -----------------
 
-because of that we are retutning high
+because of that we are returning high
 
 -----------------
 

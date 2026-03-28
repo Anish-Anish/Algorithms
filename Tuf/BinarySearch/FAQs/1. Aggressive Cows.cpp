@@ -3,7 +3,8 @@ Aggressive Cows
 
 Given an array nums of size n, which denotes the positions of stalls, and an integer k,
 which denotes the number of aggressive cows, assign stalls to k cows such that the minimum
-distance between any two cows is the maximum possible. Find the maximum possible minimum distance.
+distance between any two cows is the maximum possible.
+Find the maximum possible minimum distance.
 
 Example 1
 
@@ -13,7 +14,8 @@ Example 1
     Explanation:
 
     The maximum possible minimum distance between any two cows will be 3 when 4 cows 
-    are placed at positions [0, 3, 7, 10]. Here the distances between cows are 3, 4, and 3 respectively.
+    are placed at positions [0, 3, 7, 10]. Here the distances between cows 
+    are 3, 4, and 3 respectively.
     In no manner can we increase the minimum distance beyond 3.
 
 Example 2
@@ -21,7 +23,8 @@ Example 2
     Input : n = 5, k = 2, nums = [4, 2, 1, 3, 6]
     Output: 5
 
-    Explanation: The maximum possible minimum distance between any two cows will be 5 when 2 cows are placed at positions [1, 6]. 
+    Explanation: The maximum possible minimum distance between any two cows will be 5 
+    when 2 cows are placed at positions [1, 6]. 
 
 
 Constraints
@@ -73,9 +76,11 @@ public:
         sort(nums.begin(), nums.end());
 
         int limit = nums[n - 1] - nums[0];
-        for (int i = 1; i <= limit; i++) {
-            if (canWePlace(nums, i, k) == false) {
-                return (i - 1);
+        
+        for (int dist = 1; dist <= limit; dist++) {
+
+            if (canWePlace(nums, dist, k) == false) {
+                return (dist - 1);
             }
         }
         return limit;

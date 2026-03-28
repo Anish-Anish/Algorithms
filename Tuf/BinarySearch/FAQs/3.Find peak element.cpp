@@ -1,5 +1,4 @@
-Find peak element
-
+Find peak element 
 
 Given an array arr of integers. 
 A peak element is defined as an element greater than both of its neighbors.

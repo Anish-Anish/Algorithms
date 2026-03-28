@@ -24,7 +24,7 @@ Example 2
 Constraints
 
 1 <= m, n <= 10^4
-0 <= arr1[i[, arr2[i] < 10^9
+0 <= arr1[i], arr2[i] < 10^9
 1 <= k <= m+n
 
 
