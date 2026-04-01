@@ -7,7 +7,11 @@ The task is to find the median of the given matrix.
 
 Example 1
 
-    Input: matrix=[ [1, 4, 9], [2, 5, 6], [3, 7, 8] ] 
+    Input: matrix=[ 
+        [1, 4, 9], 
+        [2, 5, 6], 
+        [3, 7, 8] 
+    ] 
     Output: 5
 
     Explanation: If we find the linear sorted array, 
@@ -15,7 +19,11 @@ Example 1
 
 Example 2
 
-    Input: matrix=[ [1, 3, 8], [2, 3, 4], [1, 2, 5] ] 
+    Input: matrix=[ 
+        [1, 3, 8], 
+        [2, 3, 4], 
+        [1, 2, 5] 
+    ] 
     Output: 3
 
     Explanation: If we find the linear sorted array,
@@ -25,8 +33,8 @@ Constraints
 
   N==matrix.size
   M==matrix[0].size
-  1 <= N, M <= 105
-  1 <= N*M <= 106
+  1 <= N, M <= 10^5
+  1 <= N*M <= 10^6
   1 <= matrix[i] <= 10^9
  N*M is odd
 
@@ -133,4 +141,3 @@ public:
         return low; 
     }
 };
-

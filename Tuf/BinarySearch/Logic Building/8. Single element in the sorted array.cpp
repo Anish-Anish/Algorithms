@@ -96,10 +96,10 @@ key Takeaway:
 - (odd, even) index of the element then the element is in left half
        
 index  0  1  2  3  4  5  6  7  8  9  10 
-
 arr = [1, 1, 2, 2, 3, 3, 4, 5, 5, 6, 6]
-          |           |           |
-         low         mid        high
+                      ----------------
+       |           |                 |
+      low          mid              high
 
 mid is in odd index, then element is in right half. 
 

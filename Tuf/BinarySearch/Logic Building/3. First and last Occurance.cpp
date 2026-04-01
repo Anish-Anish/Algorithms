@@ -114,7 +114,7 @@ public:
 
         int firstOcc = lowerBound(nums, target);  
 
-        if(firstOcc == nums.size() || nums[firstOcc] != target) return {-1, -1}; 
+        if(firstOcc == nums.size() || nums[firstOcc] != target) return {-1, -1};  // This is imp
 
         int lastOcc = upperBound(nums, target) - 1;  
         
@@ -144,7 +144,7 @@ private:
 
             if(nums[mid] == target) {
                 first = mid;
-                high = mid - 1;  
+                high = mid - 1;   // this is the change b/w first and last occurence
             } 
 
             else if(nums[mid] < target) {
@@ -167,7 +167,7 @@ private:
 
             if(nums[mid] == target) {
                 last = mid;
-                low = mid + 1;
+                low = mid + 1;  // this is the change b/w first and last occurence
             } 
             
             else if(nums[mid] < target) {

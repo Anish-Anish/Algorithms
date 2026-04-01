@@ -15,7 +15,7 @@ Example 1
 
     Input : arr = [1, 2, 3, 4, 5, 6, 7, 8, 5, 1]
     Output: 7
-
+0
     Explanation: In this example, there is only 1 peak that is at index 7.
 
 Example 2

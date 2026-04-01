@@ -12,7 +12,11 @@ if the returned index is a peak number, otherwise 0.
 
 Example 1
 
-    Input: mat=[[10, 20, 15], [21, 30, 14], [7, 16, 32]]
+    Input: mat=[
+        [10, 20, 15], 
+        [21, 30, 14], 
+        [7,  16, 32]
+    ]
     Output: [1, 1]
 
     Explanation: The value at index [1, 1] is 30, which is a peak element 
@@ -21,7 +25,10 @@ Example 1
 
 Example 2
 
-    Input: mat=[[10, 7], [11, 17]]
+    Input: mat=[
+        [10, 7], 
+        [11, 17]
+    ]
     Output : [1, 1]
 
     Explanation:The value at index [1, 1] is 17, 
@@ -66,14 +73,12 @@ vector<int> findPeakGrid(vector<vector<int>> &arr) {
     while (low <= high) {
       int mid = (low + high) / 2; // mid column
 
-      int row =
-          maxElement(arr, mid); // send mid column and getting the row index of
+      int row = maxElement(arr, mid); // send mid column and getting the row index of
                                 // the maximum element in that column
 
-      int left =
-          mid - 1 >= 0 ? arr[row][mid - 1] : INT_MIN; // left element to mid
-      int right =
-          mid + 1 < m ? arr[row][mid + 1] : INT_MIN; // right element to mid
+      int left = mid - 1 >= 0 ? arr[row][mid - 1] : INT_MIN; // left element to mid
+
+      int right = mid + 1 < m ? arr[row][mid + 1] : INT_MIN; // right element to mid
 
       if (arr[row][mid] > left && arr[row][mid] > right) {
         return {row, mid};

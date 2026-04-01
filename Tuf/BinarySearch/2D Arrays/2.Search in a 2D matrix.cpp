@@ -9,14 +9,24 @@ determine if the target exists in the given mat or not.
 
 Example 1
 
-    Input: mat = [ [1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12] ], target = 8
+    Input: mat = [ 
+        [1,  2,  3,  4], 
+        [5,  6,  7,  8], 
+        [9, 10, 11, 12] 
+    ], 
+    target = 8
     Output: True
 
     Explanation: The target = 8 exists in the 'mat' at index (1, 3).
 
 Example 2
 
-    Input: mat = [ [1, 2, 4], [6, 7, 8], [9, 10, 34] ], target = 78
+    Input: mat = [ 
+        [1,  2,  4], 
+        [6,  7,  8], 
+        [9, 10, 34] 
+    ], 
+    target = 78
     Output: False
 
     Explanation: The target = 78 does not exist in the 'mat'. Therefore in the output, we see 'false'.
@@ -120,12 +130,13 @@ public:
         int n = mat.size();
         int m = mat[0].size();
 
-        int low = 0, high = n * m - 1;
+        int low = 0, high = n * m - 1;  // ---> High value is changed this is also imp
         
         while (low <= high) {
             int mid = (low + high) / 2;
                 
-            int row = mid / m, col = mid % m;   // Important this is the formula to convert 1D to 2D, note : m is the number of columns
+            int row = mid / m, col = mid % m;   
+            // Important this is the formula to convert 1D to 2D, note : m is the number of columns
                 
             if (mat[row][col] == target) return true;
             else if (mat[row][col] < target) low = mid + 1;

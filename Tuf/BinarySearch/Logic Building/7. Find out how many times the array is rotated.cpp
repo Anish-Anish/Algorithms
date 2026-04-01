@@ -83,8 +83,8 @@ public:
         while (low <= high) {
             int mid = (low + high) / 2;
 
-            if (nums[low] <= nums[high]) {
-                if (nums[low] < ans) {
+            if (nums[low] <= nums[high]) {   
+                if (nums[low] < ans) {      // this is the impo logic in this approach
                     index = low;
                     ans = nums[low];
                 }
@@ -92,7 +92,7 @@ public:
             }
             
             if (nums[low] <= nums[mid]) {
-                if (nums[low] < ans) {
+                if (nums[low] < ans) {  // 
                     index = low;
                     ans = nums[low];
                 }
@@ -101,7 +101,7 @@ public:
             }
             else { 
                 
-                if (nums[mid] < ans) {
+                if (nums[mid] < ans) {  // 
                     index = mid;
                     ans = nums[mid];
                 }

@@ -68,14 +68,14 @@ public:
             if (nums[mid] == target) return mid;
 
             if (nums[low] <= nums[mid]) {
-                if (nums[low] <= target && target <= nums[mid]) {
+                if (nums[low] <= target && target <= nums[mid]) { // <= equal is important else we miss the element
                     high = mid - 1;
                 } else {
                     low = mid + 1;
                 }
             } else {
 
-                if (nums[mid] <= target && target <= nums[high]) {
+                if (nums[mid] <= target && target <= nums[high]) {  // <= equal is important else we miss the element
                         
                     low = mid + 1;
                 } else {

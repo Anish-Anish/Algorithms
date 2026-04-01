@@ -41,7 +41,7 @@ Constraints
 ------------------------------------------------------------------------------------------
         Note: 
             In this kinds of probles we need to find the low and high, 
-            that is the most req skill i guess._Nonnull
+            that is the most req skill i guess.
             caz from koko eating, bouquet, agressive cows, book allocation etc...
             
             uses this only.
@@ -56,7 +56,7 @@ private:
     int countStudents(vector<int>& nums, int pages) {
         int n = nums.size();
         
-        int students = 1;
+        int students = 1;           // Greedy thinking 1st student takes 1st book
         int pagesStudent = 0;
         
         for (int i = 0; i < n; i++) {

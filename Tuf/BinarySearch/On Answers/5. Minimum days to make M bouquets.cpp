@@ -9,6 +9,8 @@ each containing k roses. Return -1 if it is not possible.
 
 Example 1
 
+    m = no of bouquets,
+    k = no of consecutive flowers in a bouquet
     Input: n = 8, nums = [7, 7, 7, 7, 13, 11, 12, 7], m = 2, k = 3
                           |      |        |        |
                           --------        ---------
@@ -133,12 +135,12 @@ private:
                 cnt = 0; 
             }
         }
-        noOfB += (cnt / k); 
+        noOfB += (cnt / k); // ALWAYS check: “What about the last segment?”
 
         return noOfB >= m; 
     }
 public:
-    int roseGarden(int n, vector<int> nums, int k, int m) {
+    int roseGarden(int n, vector<int> nums, int k, int m) {  // k - no of consecutive flowers in a bouquet, m - no of bouquets
         
         long long val = m * 1ll * k * 1ll; 
         

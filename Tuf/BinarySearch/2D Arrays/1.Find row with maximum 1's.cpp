@@ -10,21 +10,32 @@ If no 1 exists in the matrix, return -1.
 
 Example 1
 
-    Input : mat = [ [1, 1, 1], [0, 0, 1], [0, 0, 0] ]
+    Input : mat = [ 
+        [1, 1, 1], 
+        [0, 0, 1], 
+        [0, 0, 0] 
+    ]
     Output: 0
 
     Explanation: The row with the maximum number of ones is 0 (0 - indexed).
 
 Example 2
 
-    Input: mat = [ [0, 0], [0, 0] ]
+    Input: mat = [ 
+        [0, 0], 
+        [0, 0] 
+    ]
     Output: -1
 
     Explanation: The matrix does not contain any 1. So, -1 is the answer.
 
 Example 3
 
-    Input : mat = [ [0, 0, 1], [0, 1, 1], [0, 1, 1] ]
+    Input : mat = [ 
+        [0, 0, 1], 
+        [0, 1, 1], 
+        [0, 1, 1] 
+    ]
     Output:1
 
 

@@ -8,7 +8,7 @@ Find the maximum possible minimum distance.
 
 Example 1
 
-    Input: n = 6, k = 4, nums = [0, 3, 4, 7, 10, 9]
+    Input:  k = 4, nums = [0, 3, 4, 7, 10, 9]
     Output: 3
 
     Explanation:
@@ -20,7 +20,7 @@ Example 1
 
 Example 2
 
-    Input : n = 5, k = 2, nums = [4, 2, 1, 3, 6]
+    Input :  k = 2, nums = [4, 2, 1, 3, 6]
     Output: 5
 
     Explanation: The maximum possible minimum distance between any two cows will be 5 
@@ -99,7 +99,7 @@ private:
         
         int cntCows = 1; 
         
-        int last = nums[0]; 
+        int last = nums[0];             // Greedy thinking 1st one placed at 1st position
         
         for (int i = 1; i < n; i++) {
             if (nums[i] - last >= dist) {
@@ -117,7 +117,8 @@ public:
     int aggressiveCows(vector<int> &nums, int k) {
         
         int n = nums.size(); 
-        sort(nums.begin(), nums.end());
+
+        sort(nums.begin(), nums.end());         // sort
         
         int low = 1, high = nums[n - 1] - nums[0];
 

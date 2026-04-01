@@ -119,7 +119,7 @@ private:
             totalH += ceil((double) nums[i] / (double) no_of_bns);
         }
         return totalH;
-    }
+    }       
 
 public:
     int minimumRateToEatBananas(vector<int>& nums, int h) {
