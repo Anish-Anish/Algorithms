@@ -112,6 +112,7 @@ class Solution {
 
 
 steps:
+thought 💭: IDK HERE ALSO WE ARE TAKING 1st element as duplicate value 
 1. maintain two pointers i & j
 2. i traverses the array
 3. whenever nums[i] != nums[j], increment j & copy nums[i] to nums[j]
