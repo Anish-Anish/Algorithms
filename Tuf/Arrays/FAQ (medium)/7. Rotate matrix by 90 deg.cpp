@@ -50,7 +50,7 @@ Constraints
 
 Brute:
 
-Approach: nested for loops
+Approach: nested for loops and formula.
 
 class Solution {
 public:
@@ -74,6 +74,50 @@ public:
         }
     }
 };
+
+
+matrix
+
+      j=0  j=1  j=2
+      ----------------
+i=0 |  1    2    3
+i=1 |  4    5    6
+i=2 |  7    8    9
+
+n = 3
+
+n - i - 1 = 2 - i
+
+i=0, j=0
+
+
+temp[0][3-0-1]
+temp[0][2] = matrix[0][0] = 1
+
+temp
+
+0 0 1
+0 0 0
+0 0 0
+
+------
+
+i=0, j=1
+
+      j=0  j=1  j=2
+      ----------------
+i=0 |  1    2    3
+i=1 |  4    5    6
+i=2 |  7    8    9
+
+temp[1][2] = matrix[0][1] = 2
+
+temp
+
+0 0 1
+0 0 2
+0 0 0
+
 
 TC: O(N^2)
     - 2 nested for loops

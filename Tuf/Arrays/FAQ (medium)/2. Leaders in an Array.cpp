@@ -87,7 +87,7 @@ SC:
 
 Optimal:
 
-Approach: single traversal from right to left
+Approach: single traversal from back
 
 
 class Solution {
@@ -98,7 +98,8 @@ class Solution {
         int maxi = nums[n - 1];
 
         vector<int> ans;
-        ans.push_back(nums[n - 1]);
+        ans.push_back(nums[n - 1]);     # last element is always leader.
+
         for (int i = nums.size() - 2; i >= 0; i--) {
             if (nums[i] > maxi) {
                 ans.push_back(nums[i]);

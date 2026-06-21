@@ -10,7 +10,6 @@ In Pascal s triangle:
     Each row has one more element than the previous row.
     Every row starts and ends with 1.
 
-
     For all interior elements (i.e., not at the ends), the value at position (r, c) is computed as the sum of the two elements directly above it from the previous row:
     Pascal[r][c]=Pascal[r−1][c−1]+Pascal[r−1][c] where indexing is 1-based
 
@@ -77,8 +76,8 @@ class Solution {
 
         int res = 1;
 
-        for (int i = 0; i < r; i++) {
-            res = res * (n - i);
+        for (int i = 0; i < r; i++) {   #based on the trick in Observations.
+            res = res * (n - i);        # numerator and multiply with previous numerators value
             res = res / (i + 1);
         }
         
@@ -92,7 +91,9 @@ class Solution {
 Observations:
 
 -  one trick:
-
+    N
+      C
+       R
     eg:       7!         7*6*5*4*3*2*1
        7C2 = ----    = ----------------
              2!* 5!    (2*1)(5*4*3*2*1)
