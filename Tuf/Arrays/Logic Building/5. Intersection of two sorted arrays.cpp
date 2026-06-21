@@ -38,7 +38,7 @@ Constraints
 
 Brute:
 
-Approach using nested loops:
+Approach :  using nested loops & visited array
 
 nums1 = [1, 2, 2, 3, 3, 3]
 
