@@ -96,7 +96,7 @@ SC:
 =====================================================
 
 
-optimal:
+optimal: reverse array + 2 pointers to swap 
 
 
 class Solution {
