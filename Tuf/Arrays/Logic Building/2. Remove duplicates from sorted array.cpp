@@ -115,7 +115,9 @@ steps:
 1. maintain two pointers i & j
 2. i traverses the array
 3. whenever nums[i] != nums[j], increment j & copy nums[i] to nums[j]
-
+    
+      j ↘️   i
+    [ 0, 0, 3, 3, 5, 6, 6, 6 ]   in this case move the j to one position next and copy the value.
 TC:
     - O(n) single traversal
 SC:

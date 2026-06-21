@@ -1,3 +1,4 @@
+#include <mutex>
 Two Sum
 
 
@@ -126,6 +127,13 @@ class Solution {
     }
 };
 
+Observations:
+- iterate the entire array once 
+- find the remaning element for the current element
+- check remaning element is present in the hashmap
+    - if yes, return the indices
+    - else, add current element to hashmap
+
 
 TC: O(N)
     - 1 for loop
@@ -195,6 +203,9 @@ class Solution {
     }
 };
 
+
+Observations:
+- 
 
 TC: O(NlogN) + O(N)
     - sorting + 1 for loop

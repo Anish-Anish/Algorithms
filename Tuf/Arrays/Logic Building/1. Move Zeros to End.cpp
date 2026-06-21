@@ -60,9 +60,9 @@ class Solution {
 
 
 steps:
-    1. push all non-zero elements to temp
+    1. push all non-zero elements to temp 
     2. copy temp to nums
-    3. fill remaining elements with 0
+    3. fill remaining elements with in nums with  0
 
 
 TC:
@@ -95,7 +95,7 @@ class Solution {
 
 
 steps:
-    1. maintain a pointer j for next non-zero position
+    1. point the pointer in the 1st 0th place (IDK: how the 1st element is 0 always in all test cases)
     2. traverse the array with i
     3. whenever non-zero element is found, swap with j & increment j
 
@@ -113,7 +113,7 @@ SC:
 bubble sort wont work
 
 beacase in this question we need to maintain relative order of elements
-but bubble sort will work to move 0's not it will not maintain relative order of other non zero elements
+but bubble sort will work to move 0's and it will not maintain relative order of other non zero elements
 
 
 class Solution {

@@ -142,8 +142,8 @@ class Solution {
 Steps:
 1. single traversal to find largest & second largest
 2. compare current element with largest
-3. update largest & second largest 
-
+3. if curr element is not greater then largest element but it is greater then second_largest in 
+this case we need to check the condition (nums[i] != largest) to avoid assigning the same value to second_largest.
 
 TC:
     - O(n)

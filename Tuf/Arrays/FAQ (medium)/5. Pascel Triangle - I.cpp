@@ -89,7 +89,29 @@ class Solution {
     int pascalTriangleI(int r, int c) { return NCR(r - 1, c - 1); }
 };
 
+Observations:
+
+-  one trick:
+
+    eg:       7!         7*6*5*4*3*2*1
+       7C2 = ----    = ----------------
+             2!* 5!    (2*1)(5*4*3*2*1)
+            
+               (7*6) 
+            =  -----
+               (2*1)
+            
+
+        - in this example you can observe that 5*4*3*2*1 got cancelled. 
+        - then only 7*6 and 2 *1 is remaining
+        - from this we can conclude based on the 'r' value the factorial will cancel
+        - we can say that r times the factorial will cancel
+
+- then we can iterate till r value only.
+
 Tc: O(r) 
     - for calculating nCr
 Sc: O(1)
     - no extra space used
+
+

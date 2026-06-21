@@ -47,7 +47,7 @@ class Solution {
     void rotateArray(vector<int>& nums, int k) {
         int n = nums.size();
 
-        k = k % n;
+        k = k % n;          # To avoid unnecessary rotations
 
         vector<int> temp;
 
@@ -126,6 +126,7 @@ class Solution {
 steps:
 1. k is greater than n, then k = k % n to handle extra rotations
 2. reverse first k elements (ex: k=2)
+
     ---------------------------
     | 1 | 2  | 3 | 4 | 5 | 6 |   
     ---------------------------
@@ -135,6 +136,7 @@ steps:
     ---------------------------
 
 3. reverse remaining n-k elements
+
     ---------------------------
     | 2 | 1  | 3 | 4 | 5 | 6 |   
     ---------------------------
@@ -144,6 +146,7 @@ steps:
     ---------------------------
     
 4. reverse the whole array
+
     ---------------------------
     | 2 | 1  | 6 | 5 | 4 | 3 |   
     ---------------------------
