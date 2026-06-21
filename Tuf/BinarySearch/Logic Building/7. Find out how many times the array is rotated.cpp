@@ -84,7 +84,7 @@ public:
             int mid = (low + high) / 2;
 
             if (nums[low] <= nums[high]) {   
-                if (nums[low] < ans) {      // this is the impo logic in this approach
+                if (nums[low] < ans) {      // this is finding the minimum element, min(ans, nums[low]) but index is also stored.
                     index = low;
                     ans = nums[low];
                 }

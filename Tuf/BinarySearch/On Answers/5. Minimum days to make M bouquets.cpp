@@ -13,7 +13,7 @@ Example 1
     k = no of consecutive flowers in a bouquet
     Input: n = 8, nums = [7, 7, 7, 7, 13, 11, 12, 7], m = 2, k = 3
                           |      |        |        |
-                          --------        ---------
+                          ----k---        -----k----
     Output: 12
 
     Explanation: On the 12th the first 4 flowers and the last 3 flowers 
@@ -140,7 +140,8 @@ private:
         return noOfB >= m; 
     }
 public:
-    int roseGarden(int n, vector<int> nums, int k, int m) {  // k - no of consecutive flowers in a bouquet, m - no of bouquets
+    int roseGarden(int n, vector<int> nums, int k, int m) {  
+        // k - no of consecutive flowers in a bouquet, m - no of bouquets
         
         long long val = m * 1ll * k * 1ll; 
         

@@ -54,11 +54,13 @@ Optimal:
 
 Approach: Binary Search 
 
-IMPORTANT TIP FOR BS PROBLEM:
-- If we know the range lets say given number is 42
- then we are sure that the answer is in the range [0, 42]
- then if they asked to find min, max 
-- then in this case we can use BS 
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+|    IMPORTANT TIP FOR BS PROBLEM:                                         |
+|    - If we know the range lets say given number is 42                   |
+|      then we are sure that the answer is in the range [0, 42]            |
+|      then if they asked to find min, max                                 |
+|    - then in this case we can use BS                                     |
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
 
 

@@ -90,10 +90,12 @@ Optimal:
 
 Approach: Binary Search 
 
-key Takeaway:
-- first & last element is checked, if that is not then middle elements
-- (even, odd) index of the element then the element is in right half
-- (odd, even) index of the element then the element is in left half
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+|    key Takeaway:                                                         |
+|    - first & last element is checked, if that is not then middle elements|
+|    - (even, odd) index of the element then the element is in right half  |
+|    - (odd, even) index of the element then the element is in left half   |
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
        
 index  0  1  2  3  4  5  6  7  8  9  10 
 arr = [1, 1, 2, 2, 3, 3, 4, 5, 5, 6, 6]
@@ -123,7 +125,7 @@ public:
             if (                      
                 (mid % 2 == 1 && nums[mid] == nums[mid - 1])      
                 || 
-                (mid % 2 == 0 && nums[mid] == nums[mid + 1])) {   ---> (even, odd) if mid is in odd mid-1 checking even ind, if mid is in even checking odd ind index. 
+                (mid % 2 == 0 && nums[mid] == nums[mid + 1])) {   ---> (even, odd) if mid is in odd mid-1 checking previous index, if mid is in even checking next index. 
 
                 low = mid + 1;
             }

@@ -44,11 +44,12 @@ Optimal:
 
 Approach: Binary Search 
 
-key Takeaway:
-
-- eliminate the left or right half
-- start of the sorted part will always have the minimum element 
-- no need to compare the exact match of the element. 
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+|    key Takeaway:                                                       |
+|    - eliminate the left or right half                                  |  
+|    - start of the sorted part will always have the minimum element     |
+|    - no need to compare the exact match of the element.                |
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
 class Solution {
    public:
