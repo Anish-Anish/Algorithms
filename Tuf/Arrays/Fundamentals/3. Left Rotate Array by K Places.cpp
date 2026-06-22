@@ -126,6 +126,21 @@ public:
     }
 };
 
+
+
+If:
+n = 6
+k = 9
+then:
+k = 9 % 6 = 3
+
+So the calls become:
+
+swapper(0, n-k-1, nums); // swapper(0, 2, nums)
+swapper(n-k, n-1, nums); // swapper(3, 5, nums)
+swapper(0, n-1, nums); // swapper(0, 5, nums)
+
+
 steps:
 1. k is greater than n, then k = k % n to handle extra rotations
 2. reverse first k elements (ex: k=2)
