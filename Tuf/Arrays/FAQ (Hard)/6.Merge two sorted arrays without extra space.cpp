@@ -404,6 +404,14 @@ class Solution {
     }
 };
 
+Observations:
+- Start comparing elements from the end of both arrays.
+- Pick the larger element and place it at the current last available
+  position in the first array.
+- Move the pointer of the array from which the element was taken one step back.
+- Repeat this process until all elements from the second array are placed.
+- The first array now contains all elements in sorted order.
+
 
 TC: O(N + M)
 
