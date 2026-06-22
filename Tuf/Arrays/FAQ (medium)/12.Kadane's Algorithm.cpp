@@ -111,7 +111,7 @@ SC:
 
 Optimal:
 
-Approach :* * Kadane's Algorithm * *
+Approach : * * Kadane's Algorithm * *
 
 class Solution {
    public:
@@ -156,6 +156,7 @@ SC:
 
 Follow-up:
 
+-- Interviewer may ask for returning the subarray that give max sum -- 
 
 class Solution {
    public:
@@ -188,6 +189,7 @@ class Solution {
         return maxi;
     }
 };
+
 
 
 

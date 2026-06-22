@@ -77,9 +77,6 @@ class Solution {
 };
 
 
-Steps:
-    - 
-
 
 TC:
     O(N^3 * log(no. of triplets)) 

@@ -1,6 +1,5 @@
 Two Sum
 
-
 Given an array of integers nums and an integer target. Return the indices(0 - indexed) of 
 two elements in nums such that they add up to target.
 
@@ -148,8 +147,6 @@ Optimal:
 
 Approach: Sorting + 2 pointers
 
-
-
 Variations : 
     - they ask return the indices of the 2 numbers
     - they ask if the sum exists or not (yes/no)
@@ -177,8 +174,7 @@ class Solution {
             ele.push_back({nums[i], i});
         }
 
-        sort(ele.begin(), ele.end(),
-             [](const vector<int>& a, const vector<int>& b) {
+        sort(ele.begin(), ele.end(), [](const vector<int>& a, const vector<int>& b) {
                  return a[0] < b[0];
              });
 
@@ -204,7 +200,8 @@ class Solution {
 
 
 Observations:
-- 
+- here we are seding only the index not the elements not like 3 sum 
+- approach may diff, not much hard so chill and easy and understanding
 
 TC: O(NlogN) + O(N)
     - sorting + 1 for loop

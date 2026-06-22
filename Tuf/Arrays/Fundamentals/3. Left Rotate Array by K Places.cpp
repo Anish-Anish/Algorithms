@@ -100,28 +100,31 @@ optimal: reverse array + 2 pointers to swap
 
 
 class Solution {
-   public:
-    void reverse_array(vector<int>& nums, int start, int end) {
-        while (start < end) {
+
+private:
+    void swapper(int start, int end, vector<int>& nums){
+
+        while(start<end){
             int temp = nums[start];
             nums[start] = nums[end];
-            nums[end] = temp;
-            start++, end--;
+            nums[end]= temp;
+            start ++;
+            end --;
         }
     }
 
-   public:
-    void rotateArray(vector<int>& nums, int k) {
-        int n = nums.size() - 1;    
+public:
+    void rotate(vector<int>& nums, int k) {
+        
+        int n = nums.size();
 
-        k = k % (n + 1);   # carefull because n is size-1, n got reduced by 1
+        k = k % n;
 
-        reverse_array(nums, 0, k - 1);
-        reverse_array(nums, k, n);
-        reverse_array(nums, 0, n);
+        swapper(0, n-k-1 ,nums);
+        swapper(n-k, n-1,nums);
+        swapper(0,n-1,nums);
     }
 };
-
 
 steps:
 1. k is greater than n, then k = k % n to handle extra rotations
