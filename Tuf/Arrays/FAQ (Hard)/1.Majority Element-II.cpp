@@ -123,6 +123,9 @@ Optimal:
 
 Approach: Extended Boyer-Moore Voting Algorithm
 
+* * * there is possibility of 2 elements which is more than n/3 times * * *
+* * * bcz it is n/3, so 2 elements possible   * * *
+* * * in 1st case it was n/2 so only 1 element possible * * *
 
 class Solution {
    public:

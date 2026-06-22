@@ -46,30 +46,33 @@ Approach: for loops + count
 
 
 class Solution {
-   public:
-    vector<int> findMissingRepeatingNumbers(vector<int> nums) {
-        int n = nums.size();
-
-        int missing = -1, duplicate = -1;
+public:
+    vector<int> findMissingRepeatingNumbers(vector<int>& nums) {
+        
+        int n = nums.size(); 
+        int repeating = -1, missing = -1;
 
         for (int i = 1; i <= n; i++) {
-            int count = 0;
+            
+            int cnt = 0;
+            
             for (int j = 0; j < n; j++) {
-                if (nums[j] == i) {
-                    count++;
-                }
+                if (nums[j] == i) cnt++;
             }
-            if (count == 2)
-                duplicate = i;
-            else if (count == 0)
-                missing = i;
 
-            if (duplicate != -1 && missing != -1) break;
+            if (cnt == 2) repeating = i;
+            else if (cnt == 0) missing = i;
+
+            if (repeating != -1 && missing != -1)
+                break;
         }
-
-        return {duplicate, missing};
+        return {repeating, missing};
     }
 };
+
+Observations:
+-  iterate nums and check the frequency of the i th element in the array
+- after calculating the frequency check it is repeated or not 
 
 TC: O(N^2)
 
@@ -82,6 +85,96 @@ Better:
 
 Approach: Hashing
 
-* * * when ever a count is required, think of hashing * * * 
+* * * when ever a counting is required, think of hashing * * * 
 * * * when ever a frequency is required, think of hashing * * *
 
+-- we can use hashmap or array for hashing, here we are using array apporach -- 
+
+class Solution {
+public:
+    vector<int> findMissingRepeatingNumbers(vector<int>& nums) {
+        
+        int n = nums.size(); 
+        
+        int hash[n + 1] = {0};
+        
+        for (int i = 0; i < n; i++) {
+            hash[nums[i]]++;
+        }
+
+        int repeating = -1, missing = -1;
+        
+        for (int i = 1; i <= n; i++) {
+            if (hash[i] == 2) {
+                repeating = i;
+            } else if (hash[i] == 0) {
+                missing = i;
+            }
+
+            if (repeating != -1 && missing != -1) {
+                break;
+            }
+        }
+        
+        return {repeating, missing};
+    }
+};
+
+
+
+--------------------------------------------------------------------------------
+
+optimal - I 
+
+Approach: Using Math equation
+
+Note: Whenever you are using the square of first n natural numbers, use long long to avoid overflow
+
+
+class Solution {
+public:
+    vector<int> findMissingRepeatingNumbers(vector<int>& nums) {
+        
+        long long n = nums.size(); 
+
+        long long SN = (n * (n + 1)) / 2;       //sum of natural numbers
+        
+        long long S2N = (n * (n + 1) * (2 * n + 1)) / 6;   //sum of square of natural numbers
+
+        long long S = 0, S2 = 0;
+
+        for (int i = 0; i < n; i++) {
+            S += nums[i];   // sum of given array
+            S2 += (long long)nums[i] * (long long)nums[i];   // sum of square of given array
+        }
+
+        long long val1 = S - SN;  // given arr sum - total arr sum.
+        
+        long long val2 = S2 - S2N; //given arr sq sum - total arr sq sum => A^2 - B^2
+
+        //Calculate X + Y using X + Y = (X^2 - Y^2) / (X - Y)
+        val2 = val2 / val1;
+
+        /* Calculate X and Y from X + Y and X - Y
+         X = ((X + Y) + (X - Y)) / 2
+         Y = X - (X - Y)*/
+        long long x = (val1 + val2) / 2;
+        long long y = x - val1;
+
+        return {(int)x, (int)y};
+    }
+};
+
+
+TC: O(N) + O(1) = O(N)
+
+    - O(N) for loop to calculate the sum and square of sum
+    - O(1) for other operations
+SC: O(1)
+    - only constant extra space used for variables
+
+
+-------------------------------------------------------------------------------------
+
+
+Approach: XOR 
