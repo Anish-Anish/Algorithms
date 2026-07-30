@@ -47,7 +47,7 @@ class Solution {
     void rotateArray(vector<int>& nums, int k) {
         int n = nums.size();
 
-        k = k % n;          # To avoid unnecessary rotations
+        k = k % n;          // To avoid unnecessary rotations
 
         vector<int> temp;
 

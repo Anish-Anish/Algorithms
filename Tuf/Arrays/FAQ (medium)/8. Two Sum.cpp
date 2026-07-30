@@ -145,7 +145,7 @@ SC: O(N)
 
 Optimal:
 
-Approach: Sorting + 2 pointers
+Approach: Sorting + 2 pointers -> bcz they asked to return indices
 
 Variations : 
     - they ask return the indices of the 2 numbers
@@ -197,6 +197,27 @@ class Solution {
         return {-1, -1};
     }
 };
+
+
+
+// Optimal approach
+
+vector<int> twoSum(vector<int>& nums, int target) {
+
+    unordered_map<int,int> mp;
+
+    for(int i=0;i<nums.size();i++){
+
+        int need = target - nums[i];
+
+        if(mp.count(need))
+            return {mp[need],i};
+
+        mp[nums[i]] = i;
+    }
+
+    return {};
+}
 
 
 Observations:

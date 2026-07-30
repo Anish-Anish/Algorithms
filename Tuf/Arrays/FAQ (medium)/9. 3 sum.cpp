@@ -171,7 +171,7 @@ SC:
 
 Optimal:
 
-Approach: Sorting + 2 pointers
+Approach: Sorting + 3 pointers -> unlike 2 pointers they asked to return all pairs.
 
 
 class Solution {
@@ -210,7 +210,7 @@ class Solution {
                 }
             }
         }
-
+  
         vector<vector<int>> ans(triplets.begin(), triplets.end());
         return ans;
     }
