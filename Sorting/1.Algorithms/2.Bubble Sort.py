@@ -39,6 +39,8 @@ Source: https://takeuforward.org/practice/dsa/bubble-sort
 
 # =====================================================
 # Solution:
+# Approach: Adjacent swaps in nested loops with early exit.
+# Pattern: A swap-free pass detects when a nearly sorted array is done.
 
 
 class Solution:

@@ -32,6 +32,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Two nested loops over pairs with i < j.
+# Pattern: On small inputs, test the doubled-value condition on each pair.
 
 
 class SolutionBrute:
@@ -83,6 +85,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: Merge sort + separate two-pointer count before each merge.
+# Pattern: Sorted halves let one pointer count a growing valid prefix.
 
 
 class Solution:

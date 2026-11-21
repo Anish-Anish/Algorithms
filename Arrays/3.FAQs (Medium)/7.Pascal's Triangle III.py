@@ -44,6 +44,8 @@ Constraints:
 
 # =====================================================
 # Optimal:
+# Approach: Generate each row using the binomial recurrence.
+# Pattern: For the whole triangle, reuse the same row generator.
 
 
 class Solution:

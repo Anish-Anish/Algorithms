@@ -24,6 +24,8 @@ Constraints:
 
 # =====================================================
 # Brute:
+# Approach: Sort in place and read the last element.
+# Pattern: Sorted order makes the maximum an endpoint.
 
 
 class SolutionBrute:
@@ -52,6 +54,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: One pass tracking the maximum.
+# Pattern: A single extreme needs only the best value seen so far.
 
 
 class Solution:

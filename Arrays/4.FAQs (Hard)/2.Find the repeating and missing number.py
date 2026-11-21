@@ -31,6 +31,8 @@ Constraints:
 
 # =====================================================
 # Brute:
+# Approach: Two nested loops to count each expected value.
+# Pattern: In a known range, zero and two occurrences identify the answers.
 
 
 class SolutionBrute:
@@ -81,6 +83,8 @@ class SolutionBrute:
 
 # =====================================================
 # Better:
+# Approach: Frequency array indexed by value.
+# Pattern: Use a dense value range as indices, then find counts 0 and 2.
 
 
 class SolutionBetter:
@@ -133,6 +137,8 @@ class SolutionBetter:
 
 # =====================================================
 # Optimal-I:
+# Approach: Expected sums and sums of squares to solve equations.
+# Pattern: Two missing pieces of information need two independent totals.
 
 
 class SolutionOptimalI:
@@ -197,6 +203,8 @@ class SolutionOptimalI:
 
 # =====================================================
 # Optimal-II:
+# Approach: XOR cancellation + split by a differing bit + count check.
+# Pattern: Split the two unmatched values by a bit where they differ.
 
 
 class Solution:

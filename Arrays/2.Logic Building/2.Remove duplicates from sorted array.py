@@ -44,6 +44,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Hash set + sorting + write-back.
+# Pattern: Use a set for uniqueness; sorting restores the required order.
 
 
 class SolutionBrute:
@@ -86,6 +88,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: Read and write pointers over adjacent duplicates.
+# Pattern: Sorted input puts equal values together, so skip repeats.
 
 
 class Solution:

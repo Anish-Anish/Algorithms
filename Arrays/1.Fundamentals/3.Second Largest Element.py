@@ -27,6 +27,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Sort, then scan backward past the maximum.
+# Pattern: Sorting puts duplicates together and ranks distinct values.
 
 
 class SolutionBrute:
@@ -80,6 +82,8 @@ class SolutionBrute:
 
 # =====================================================
 # Better:
+# Approach: Two scans: find the maximum, then the best distinct value.
+# Pattern: Once the maximum is known, exclude it in a second scan.
 
 
 class SolutionBetter:
@@ -126,6 +130,8 @@ class SolutionBetter:
 
 # =====================================================
 # Optimal:
+# Approach: One pass tracking the two largest distinct values.
+# Pattern: A fixed top-two query only needs two running candidates.
 
 
 class Solution:

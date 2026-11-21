@@ -32,6 +32,8 @@ Constraints:
 
 # =====================================================
 # Brute:
+# Approach: Temporary prefix buffer, left shift, then copy back.
+# Pattern: Save the prefix when shifting would overwrite it.
 
 
 class SolutionBrute:
@@ -77,6 +79,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: Three reversals using two pointers.
+# Pattern: Use reversals to exchange two blocks without a buffer.
 
 
 class Solution:

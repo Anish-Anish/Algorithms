@@ -33,6 +33,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Two nested loops to count each candidate.
+# Pattern: For small inputs, verify a frequency threshold by rescanning.
 
 
 class SolutionBrute:
@@ -76,6 +78,8 @@ class SolutionBrute:
 
 # =====================================================
 # Better:
+# Approach: Hash map of frequencies, followed by a threshold check.
+# Pattern: Cache counts when repeated scans would recount the same values.
 
 
 class SolutionBetter:
@@ -124,6 +128,8 @@ class SolutionBetter:
 
 # =====================================================
 # Optimal:
+# Approach: Boyer-Moore voting plus a verification pass.
+# Pattern: A value above n/2 survives canceling pairs of different values.
 
 
 class Solution:

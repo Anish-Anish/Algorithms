@@ -38,6 +38,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Forward two-pointer merge into a buffer, then copy back.
+# Pattern: A buffer makes a forward merge safe even with overlapping output.
 
 
 class SolutionBrute:
@@ -105,6 +107,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal-I:
+# Approach: Swap out-of-order values across the boundary, then sort.
+# Pattern: Separate the smaller and larger groups before ordering each side.
 
 
 class SolutionOptimalI:
@@ -166,6 +170,8 @@ class SolutionOptimalI:
 
 # =====================================================
 # Optimal-II:
+# Approach: Gap-based compare and swap across both arrays.
+# Pattern: Treat two arrays as one indexed range when a buffer is unavailable.
 
 
 class SolutionOptimalII:
@@ -240,6 +246,8 @@ class SolutionOptimalII:
 
 # =====================================================
 # Optimal-III:
+# Approach: Backward two-pointer merge into the spare slots.
+# Pattern: Fill spare slots from the end to protect unread values.
 
 
 class Solution:

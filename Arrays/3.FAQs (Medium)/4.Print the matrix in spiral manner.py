@@ -29,6 +29,8 @@ from typing import List
 
 # =====================================================
 # Optimal:
+# Approach: Four boundary pointers that shrink after each edge.
+# Pattern: For a perimeter-first traversal, peel one layer at a time.
 
 
 class Solution:

@@ -30,6 +30,8 @@ Constraints:
 
 # =====================================================
 # Brute:
+# Approach: Two nested loops: check each value against its suffix.
+# Pattern: A leader is defined by a comparison with every value to its right.
 
 
 class SolutionBrute:
@@ -79,6 +81,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: Right-to-left scan with a running suffix maximum.
+# Pattern: One suffix maximum answers all comparisons to the right.
 
 
 class Solution:

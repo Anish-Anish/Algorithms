@@ -25,6 +25,8 @@ Constraints:
 
 # =====================================================
 # Brute:
+# Approach: Built-in in-place sort.
+# Pattern: Use comparison sorting as a baseline when helpers are allowed.
 
 
 class SolutionBrute:
@@ -47,6 +49,8 @@ class SolutionBrute:
 
 # =====================================================
 # Better:
+# Approach: Count 0s, 1s, and 2s, then rewrite the array.
+# Pattern: A tiny value range lets counts replace comparisons.
 
 
 class SolutionBetter:
@@ -98,6 +102,8 @@ class SolutionBetter:
 
 # =====================================================
 # Optimal:
+# Approach: Dutch national flag partition with three pointers.
+# Pattern: Three categories can be grouped in one in-place pass.
 
 
 class Solution:

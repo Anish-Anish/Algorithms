@@ -35,6 +35,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Two sign-based lists, then interleave them.
+# Pattern: Separate the groups first when both must keep their own order.
 
 
 class SolutionBrute:
@@ -88,6 +90,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: One pass with separate even and odd write indices.
+# Pattern: Each sign has predictable slots, so write directly to them.
 
 
 class Solution:

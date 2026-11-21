@@ -38,6 +38,8 @@ import random
 
 # =====================================================
 # Solution:
+# Approach: Random pivot + two-pointer partition + recursive calls.
+# Pattern: A pivot in its final slot splits sorting into independent ranges.
 
 
 class Solution:

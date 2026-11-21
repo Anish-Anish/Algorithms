@@ -40,6 +40,8 @@ Source: https://takeuforward.org/practice/dsa/merge-sorting
 
 # =====================================================
 # Solution:
+# Approach: Divide and conquer + two-pointer merge with a buffer.
+# Pattern: Two sorted halves can be combined in one linear pass.
 
 
 class Solution:

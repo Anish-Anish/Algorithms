@@ -40,6 +40,8 @@ Source: https://takeuforward.org/practice/dsa/selection-sort
 
 # =====================================================
 # Solution:
+# Approach: Two nested loops: find the minimum and swap once per pass.
+# Pattern: Choose selection sort for small inputs when writes are costly.
 
 
 class Solution:

@@ -43,6 +43,8 @@ Constraints:
 
 # =====================================================
 # Optimal:
+# Approach: Generate adjacent binomial coefficients by recurrence.
+# Pattern: For a full row, derive each entry from the one before it.
 
 
 class Solution:

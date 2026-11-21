@@ -35,6 +35,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Two nested loops over pairs with i < j.
+# Pattern: Small input lets you check the inversion rule on every pair.
 
 
 class SolutionBrute:
@@ -75,6 +77,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: Merge sort with cross-inversion counting during merge.
+# Pattern: A smaller right value pairs with every remaining left value.
 
 
 class Solution:

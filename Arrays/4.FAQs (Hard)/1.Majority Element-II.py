@@ -29,6 +29,8 @@ from collections import defaultdict
 
 # =====================================================
 # Brute:
+# Approach: Two nested loops to count each candidate.
+# Pattern: For small n, check each candidate against the n/3 threshold.
 
 
 class SolutionBrute:
@@ -84,6 +86,8 @@ class SolutionBrute:
 
 # =====================================================
 # Better:
+# Approach: Hash map of counts with a threshold-crossing check.
+# Pattern: Record the first crossing to emit each qualifying value once.
 
 
 class SolutionBetter:
@@ -140,6 +144,8 @@ class SolutionBetter:
 
 # =====================================================
 # Optimal:
+# Approach: Two-candidate Boyer-Moore voting plus verification.
+# Pattern: At most two values exceed n/3, so track two candidates.
 
 
 class Solution:

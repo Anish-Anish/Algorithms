@@ -37,6 +37,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Three nested loops + sorted tuples in a hash set.
+# Pattern: For small n, try every triple; sort matches into uniform keys.
 
 
 class SolutionBrute:
@@ -85,6 +87,8 @@ class SolutionBrute:
 
 # =====================================================
 # Better:
+# Approach: Two nested loops + complement hashing + sorted tuples.
+# Pattern: Fix one value, then use a hash set to solve the remaining sum.
 
 
 class SolutionBetter:
@@ -156,6 +160,8 @@ class SolutionBetter:
 
 # =====================================================
 # Optimal:
+# Approach: Sort + fix one value + two pointers.
+# Pattern: A fixed first value reduces 3 Sum to a sorted pair search.
 
 
 class Solution:

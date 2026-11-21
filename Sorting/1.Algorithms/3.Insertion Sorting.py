@@ -39,6 +39,8 @@ Source: https://takeuforward.org/practice/dsa/insertion-sorting
 
 # =====================================================
 # Solution:
+# Approach: Grow a sorted prefix by shifting larger values right.
+# Pattern: Insertion works well when new values only need a short shift.
 
 
 class Solution:

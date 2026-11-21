@@ -42,6 +42,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Backtrack to generate permutations, then sort and scan.
+# Pattern: Factorial enumeration is a baseline for tiny distinct inputs.
 
 
 class SolutionBrute:
@@ -131,6 +133,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: Find the rightmost ascent, swap, then reverse its suffix.
+# Pattern: Change the latest possible position for the smallest increase.
 
 
 class Solution:

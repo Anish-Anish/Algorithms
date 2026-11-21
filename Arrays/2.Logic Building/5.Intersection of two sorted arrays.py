@@ -34,6 +34,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Nested while loops with visited flags.
+# Pattern: Each matching occurrence is used once, so mark its index.
 
 
 class SolutionBrute:
@@ -91,6 +93,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: Two pointers: advance the smaller value or match both.
+# Pattern: In sorted arrays, the smaller value cannot match later.
 
 
 class Solution:

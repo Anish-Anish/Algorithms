@@ -27,6 +27,8 @@ Constraints:
 
 # =====================================================
 # Brute:
+# Approach: Two passes using separate row and column marker arrays.
+# Pattern: Mark from original zeros before writing any new zeros.
 
 
 class SolutionBrute:
@@ -69,6 +71,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: Reuse the first row and column as markers, with two flags.
+# Pattern: When space is tight, store row and column flags in the matrix.
 
 
 class Solution:

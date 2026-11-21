@@ -27,6 +27,8 @@ Constraints:
 
 # =====================================================
 # Brute:
+# Approach: Three nested loops: pick bounds and recompute the product.
+# Pattern: For small n, evaluate each contiguous interval directly.
 
 
 class SolutionBrute:
@@ -68,6 +70,8 @@ class SolutionBrute:
 
 # =====================================================
 # Better:
+# Approach: Two nested loops with a running product for each start.
+# Pattern: Extending an interval multiplies its product by just one value.
 
 
 class SolutionBetter:
@@ -118,6 +122,8 @@ class SolutionBetter:
 
 # =====================================================
 # Optimal:
+# Approach: Prefix and suffix products with resets at zeros.
+# Pattern: Zeros split runs; an odd negative count calls for trimming an end.
 
 
 class Solution:

@@ -38,6 +38,8 @@ Source: https://takeuforward.org/practice/dsa/recursive-bubble-sort
 
 # =====================================================
 # Solution:
+# Approach: One adjacent-swap pass per recursive call.
+# Pattern: Fixing the largest value leaves a prefix one item shorter.
 
 
 class Solution:

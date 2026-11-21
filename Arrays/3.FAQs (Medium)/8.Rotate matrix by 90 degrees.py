@@ -25,6 +25,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Two nested loops map cells into a new matrix.
+# Pattern: Use a buffer when a direct coordinate move would overwrite a cell.
 
 
 class SolutionBrute:
@@ -64,6 +66,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: In-place transpose followed by reversing each row.
+# Pattern: A square matrix rotation can be built from two in-place flips.
 
 
 class Solution:

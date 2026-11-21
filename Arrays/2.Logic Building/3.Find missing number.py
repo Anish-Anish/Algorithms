@@ -30,6 +30,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Two nested loops: scan for each expected value.
+# Pattern: A known value range lets you test each candidate directly.
 
 
 class SolutionBrute:
@@ -85,6 +87,8 @@ class SolutionBrute:
 
 # =====================================================
 # Better:
+# Approach: Frequency array indexed by value.
+# Pattern: A small, dense value range makes direct indexing practical.
 
 
 class SolutionBetter:
@@ -128,6 +132,8 @@ class SolutionBetter:
 
 # =====================================================
 # Optimal-I:
+# Approach: Arithmetic-series sum minus the actual sum.
+# Pattern: One missing value in a full range equals the sum shortfall.
 
 
 class SolutionOptimalI:
@@ -164,6 +170,8 @@ class SolutionOptimalI:
 
 # =====================================================
 # Optimal-II:
+# Approach: XOR the expected range with the input.
+# Pattern: Matching values cancel under XOR, leaving the missing one.
 
 
 class Solution:

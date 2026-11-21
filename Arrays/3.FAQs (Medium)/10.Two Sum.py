@@ -34,6 +34,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Two nested loops over index pairs.
+# Pattern: Small input makes it practical to try every distinct pair.
 
 
 class SolutionBrute:
@@ -74,6 +76,8 @@ class SolutionBrute:
 
 # =====================================================
 # Better:
+# Approach: One pass with a hash map of previously seen indices.
+# Pattern: For a fixed target, look up target minus the current value.
 
 
 class SolutionBetter:
@@ -134,6 +138,8 @@ class SolutionBetter:
 
 # =====================================================
 # Optimal:
+# Approach: Sort value-index pairs, then use two pointers.
+# Pattern: Sorted sums tell you which end to move; save original indices.
 
 
 class Solution:

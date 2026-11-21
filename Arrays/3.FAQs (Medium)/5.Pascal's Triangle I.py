@@ -51,6 +51,8 @@ Constraints:
 
 # =====================================================
 # Optimal:
+# Approach: Compute one binomial coefficient with a product formula.
+# Pattern: A single Pascal entry is C(row - 1, col - 1).
 
 
 class Solution:

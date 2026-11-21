@@ -32,6 +32,8 @@ from typing import List
 
 # =====================================================
 # Optimal:
+# Approach: One pass with current and longest run counters.
+# Pattern: A zero breaks a run, so reset the current length there.
 
 
 class Solution:

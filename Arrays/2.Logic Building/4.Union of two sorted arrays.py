@@ -31,6 +31,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Hash set + sorting across both arrays.
+# Pattern: Use a set to combine distinct values, then sort the result.
 
 
 class SolutionBrute:
@@ -72,6 +74,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: Two-pointer merge with duplicate skipping.
+# Pattern: Sorted inputs let you take the smaller next value in order.
 
 
 class Solution:

@@ -28,6 +28,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Three nested loops: pick bounds and recompute the sum.
+# Pattern: For small n, check each contiguous interval directly.
 
 
 class SolutionBrute:
@@ -82,6 +84,8 @@ class SolutionBrute:
 
 # =====================================================
 # Better:
+# Approach: Two nested loops with a running sum for each start.
+# Pattern: Extending a fixed start changes the sum by just one term.
 
 
 class SolutionBetter:
@@ -136,6 +140,8 @@ class SolutionBetter:
 
 # =====================================================
 # Optimal:
+# Approach: Kadane's algorithm: reset a negative running sum.
+# Pattern: A negative prefix only lowers the sum of any extension.
 
 
 class Solution:

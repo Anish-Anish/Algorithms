@@ -25,6 +25,8 @@ Constraints:
 
 # =====================================================
 # Optimal:
+# Approach: Linear scan with early return.
+# Pattern: An unsorted array and a first-match query call for a scan.
 
 
 class Solution:

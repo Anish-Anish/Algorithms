@@ -30,6 +30,8 @@ Constraints:
 
 # =====================================================
 # Optimal:
+# Approach: Save the first value, shift left, and restore at the end.
+# Pattern: A one-step rotation wraps just one value across the ends.
 
 
 class Solution:

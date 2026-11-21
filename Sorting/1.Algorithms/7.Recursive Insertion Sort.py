@@ -41,6 +41,8 @@ Source: https://takeuforward.org/practice/dsa/recursive-insertion-sort
 
 # =====================================================
 # Brute:
+# Approach: Recurse on the prefix, then insert the last value with shifts.
+# Pattern: If the prefix is sorted, only the final value needs placement.
 
 
 class SolutionBrute:
@@ -86,6 +88,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: Recurse on the prefix, then insert the last value with shifts.
+# Pattern: If the prefix is sorted, only the final value needs placement.
 
 
 class Solution:

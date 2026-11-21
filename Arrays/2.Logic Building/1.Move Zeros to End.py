@@ -33,6 +33,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Buffer nonzeros, copy them back, then fill with zeros.
+# Pattern: A buffer makes it easy to keep the original nonzero order.
 
 
 class SolutionBrute:
@@ -79,6 +81,8 @@ class SolutionBrute:
 
 # =====================================================
 # Optimal:
+# Approach: Read and write pointers with in-place swaps.
+# Pattern: Pack kept values into the next free slot as you scan.
 
 
 class Solution:

@@ -33,6 +33,8 @@ from typing import List
 
 # =====================================================
 # Brute:
+# Approach: Four nested loops + sorted tuples in a hash set.
+# Pattern: Try every quadruple for tiny n; normalize matches for uniqueness.
 
 
 class SolutionBrute:
@@ -83,6 +85,8 @@ class SolutionBrute:
 
 # =====================================================
 # Better:
+# Approach: Three nested loops + complement hashing + sorted tuples.
+# Pattern: Look up the fourth value instead of scanning a fourth loop.
 
 
 class SolutionBetter:
@@ -150,6 +154,8 @@ class SolutionBetter:
 
 # =====================================================
 # Optimal:
+# Approach: Sort + fix two values + two pointers.
+# Pattern: Fix two values to reduce 4 Sum to a sorted pair search.
 
 
 class Solution:
