@@ -88,26 +88,29 @@ class Solution:
 
     # Method to find the maximum length subarray with sum zero using prefix sum
     # and hash map
-    def maxLen(self, arr):
-        sumMap = {}  # Map to store first occurrence of cumulative sum
-        maxLength = 0
-        sum = 0
+class Solution:
+    def maxLen(self, nums):
+        # Your code goes here
+        #longestSubarray ==0
 
-        # Traverse the array
-        for i in range(len(arr)):
-            sum += arr[i]  # Compute the running sum
+        prefixSum = 0
+        maxLen = 0
+        k = 0
+        # Prefix sum 0 occurs before index 0
+        prefixMap = {0: -1}
 
-            # If sum is zero, the subarray from index 0 to i has sum 0
-            if sum == 0:
-                maxLength = i + 1
-            # If the sum has been seen before, update maxLength
-            elif sum in sumMap:
-                maxLength = max(maxLength, i - sumMap[sum])
-            else:
-                # Store the first occurrence of the cumulative sum
-                sumMap[sum] = i
+        for i in range(len(nums)):
+            prefixSum += nums[i]
 
-        return maxLength  # Return the maximum length of subarray with sum zero
+            rem = prefixSum - k
 
+            if rem in prefixMap:
+                length = i - prefixMap[rem]
+                maxLen = max(maxLen, length)
+
+            if prefixSum not in prefixMap:
+                prefixMap[prefixSum] = i
+
+        return maxLen
 # TC: O(n) average case.
 # SC: O(n).

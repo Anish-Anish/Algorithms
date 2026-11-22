@@ -125,31 +125,26 @@ class Solution:
     Related: Count subarrays with given xor K.
     """
 
+class Solution:
     def subarraySum(self, nums, k):
-        n = len(nums)
-        prefix_sum_map = {0: 1}
-        current_prefix_sum = 0
-        subarray_count = 0
+      
+        prefixSum = 0
+        count = 0
 
-        for i in range(n):
-            # Add current element to the prefix sum:
-            current_prefix_sum += nums[i]
+        # Prefix sum 0 occurs before index 0
+        prefixMap = {0: 1}
 
-            """Calculate the value to remove
-           (current_prefix_sum - k)"""
-            sum_to_remove = current_prefix_sum - k
+        for i in range(len(nums)):
+            prefixSum += nums[i]
 
-            """ Add the number of subarrays
-            with the sum to be removed"""
-            subarray_count += prefix_sum_map.get(sum_to_remove, 0)
+            rem = prefixSum - k
 
-            """ Update the count of  current
-            prefix sum in the map"""
-            prefix_sum_map[current_prefix_sum] = (
-                prefix_sum_map.get(current_prefix_sum, 0) + 1
-            )
+            if rem in prefixMap:
+                count += prefixMap[rem]
 
-        return subarray_count
+            prefixMap[prefixSum] = prefixMap.get(prefixSum, 0) + 1
+
+        return count
 
 # TC: O(n) average case.
 # SC: O(n).

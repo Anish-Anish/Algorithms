@@ -120,28 +120,26 @@ class Solution:
     Related: Count subarrays with given sum.
     """
 
+class Solution:
     def subarraysWithXorK(self, nums, k):
-        n = len(nums)
-        xr = 0
-        mpp = {}
-        # setting the value of 0.
-        mpp[xr] = mpp.get(xr, 0) + 1
-        cnt = 0
 
-        for i in range(n):
-            # prefix XOR till index i:
-            xr = xr ^ nums[i]
+        prefixSum = 0
+        count = 0
 
-            # By formula: x = xr ^ k:
-            x = xr ^ k
+        # Prefix sum 0 occurs before index 0
+        prefixMap = {0: 1}
 
-            # add the occurrence of xr ^ k to the count:
-            cnt += mpp.get(x, 0)
+        for i in range(len(nums)):
+            prefixSum ^= nums[i]
 
-            # Insert the prefix xor till index i into the map:
-            mpp[xr] = mpp.get(xr, 0) + 1
+            rem = prefixSum ^ k
 
-        return cnt
+            if rem in prefixMap:
+                count += prefixMap[rem]
 
+            prefixMap[prefixSum] = prefixMap.get(prefixSum, 0) + 1
+
+        return count
+        
 # TC: O(n) average case.
 # SC: O(n).

@@ -40,6 +40,17 @@ Source: https://takeuforward.org/practice/dsa/longest-subarray-with-sum-k
 # Pattern: For tiny inputs, sum each candidate interval from scratch.
 
 
+
+
+
+# - - -- - -- - - -- - - - - - --  -- - -
+
+#  for sum == k and sum == 0 use the same approach 
+# for count array sum =0 and sum ^ use same approach
+
+
+
+
 class SolutionBrute:
     """
     Steps:
@@ -90,33 +101,26 @@ class Solution:
     """
 
     def longestSubarray(self, nums, k):
-        n = len(nums)
 
-        preSumMap = {}
-        sum = 0
+        prefixSum = 0
         maxLen = 0
-        for i in range(n):
-            # calculate the prefix sum till index i
-            sum += nums[i]
+        # k = 0
+        # Prefix sum 0 occurs before index 0
+        prefixMap = {0: -1}
 
-            # if the sum equals k, update maxLen
-            if sum == k:
-                maxLen = max(maxLen, i + 1)
+        for i in range(len(nums)):
+            prefixSum += nums[i]
 
-            # calculate the sum of remaining part i.e., sum - k
-            rem = sum - k
+            rem = prefixSum - k
 
-            # calculate the length and update maxLen
-            if rem in preSumMap:
-                length = i - preSumMap[rem]
+            if rem in prefixMap:
+                length = i - prefixMap[rem]
                 maxLen = max(maxLen, length)
 
-            # update the map if sum is not already present
-            if sum not in preSumMap:
-                preSumMap[sum] = i
+            if prefixSum not in prefixMap:
+                prefixMap[prefixSum] = i
 
         return maxLen
-
 # TC: O(n) average case.
 # SC: O(n).
 
