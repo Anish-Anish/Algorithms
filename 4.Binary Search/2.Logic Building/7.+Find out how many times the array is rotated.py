@@ -109,10 +109,10 @@ class Solution:
                     index = low
                     ans = nums[low]
                 # Eliminate left half
-                low = mid + 1
+
             else:
                 # update the ans if it
-                # is less than nums[mid]
+                # is less than nums[mid]                    ---- omkar
                 if nums[mid] < ans:
                     index = mid
                     ans = nums[mid]
@@ -124,3 +124,22 @@ class Solution:
 
 # TC: O(log n).
 # SC: O(1).
+
+
+# --------------------------------------------------------------------
+
+def findKRotation(self, nums):
+        low, high = 0, len(nums) - 1
+
+        while low < high:
+            mid = (low + high) // 2
+
+            if nums[mid] > nums[high]:
+                low = mid + 1
+            else:
+                high = mid
+
+        return low
+
+
+# same as finding mini bcz till mini the array elements gets rotated

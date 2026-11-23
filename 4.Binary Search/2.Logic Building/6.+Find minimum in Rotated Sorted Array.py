@@ -100,6 +100,9 @@ class Solution:
             else:
                 # Update ans with minimum
                 # of ans and arr[mid]
+
+                #  [ 7,8,1,2,3,4,5,6]
+                #    l     m       h     -> in this case the if low <= mid will fail
                 ans = min(ans, arr[mid])
 
                 # Move to the left part
@@ -110,3 +113,22 @@ class Solution:
 
 # TC: O(log n).
 # SC: O(1).
+
+
+
+
+# --------------------------------------------------------------------
+
+def findMin(self, nums):
+        low, high = 0, len(nums) - 1
+
+        while low < high:
+            mid = (low + high) // 2
+
+            if nums[mid] > nums[high]:
+                low = mid + 1
+            else:
+                high = mid
+
+        return nums[low]
+
