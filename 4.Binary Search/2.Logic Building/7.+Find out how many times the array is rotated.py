@@ -112,7 +112,7 @@ class Solution:
 
             else:
                 # update the ans if it
-                # is less than nums[mid]                    ---- omkar
+                # is less than nums[mid]                    
                 if nums[mid] < ans:
                     index = mid
                     ans = nums[mid]

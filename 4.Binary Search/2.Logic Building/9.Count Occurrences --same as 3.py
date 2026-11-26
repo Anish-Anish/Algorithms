@@ -125,3 +125,51 @@ class Solution:
 
 # TC: O(log n).
 # SC: O(1).
+
+
+
+# ---------------------------------
+
+# we can also use the upper and lower bound 
+# to find the count of occurrences of target in sorted array.
+class Solution:
+
+    def lowerBound(self, arr, target):
+        low, high = 0, len(arr) - 1
+        ans = len(arr)
+
+        while low <= high:
+            mid = (low + high) // 2
+
+            if arr[mid] >= target:
+                ans = mid
+                high = mid - 1
+            else:
+                low = mid + 1
+
+        return ans
+
+    def upperBound(self, arr, target):
+        low, high = 0, len(arr) - 1
+        ans = len(arr)
+
+        while low <= high:
+            mid = (low + high) // 2
+
+            if arr[mid] > target:
+                ans = mid
+                high = mid - 1
+            else:
+                low = mid + 1
+
+        return ans
+
+    def countOccurrences(self, arr, target):
+
+        first = self.lowerBound(arr, target)
+        last = self.upperBound(arr, target)
+
+        return last - first
+
+# ---------------------------------
+#  for 3rd question also we can use upper and lower bound

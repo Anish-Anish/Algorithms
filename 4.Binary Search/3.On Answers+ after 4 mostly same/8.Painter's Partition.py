@@ -91,3 +91,14 @@ class Solution:
 
 # TC: O(n log(capacity range + 1)).
 # SC: O(1).
+
+
+
+# ---------------------------
+# Problem				What is low?				What is high?
+# Painter's Partition		Largest board length			Total board length
+# Book Allocation			Largest book's pages			Total pages
+# Shipping Capacity			Heaviest package				Total package weight
+# Split Array Largest Sum		Largest element				Total array sum
+
+# All four use the same bounds when their array values are positive.
